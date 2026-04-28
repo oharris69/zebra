@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/zebra/language-masters/en:/",
+    "/content/zebra/language-masters/en/:/en/",
+    "/content/zebra/language-masters/fr/:/fr/",
+    "/content/zebra/language-masters/fr:/fr",
+    "/content/zebra/language-masters/es/:/es/",
+    "/content/zebra/language-masters/es:/es",
+    "/content/zebra/language-masters/ja/:/ja/",
+    "/content/zebra/language-masters/ja:/ja",
+    "/content/zebra/language-masters/de/:/de/",
+    "/content/zebra/language-masters/de:/de",
+    "/content/zebra/configuration:/.helix/config.json",
+    "/content/zebra/metadata:/metadata.json",
+    "/content/zebra/redirects:/redirects.json",
+    "/content/zebra/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/zebra/",
+    "/content/dam/zebra/"
   ]
 }
